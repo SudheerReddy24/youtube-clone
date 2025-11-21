@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html {
+    height: 100%;
+    scroll-behavior: smooth;
+}
+
+/* width */
+::-webkit-scrollbar {
+    width: 10px;
+    background: #404040;
+    border-radius: 10px;
+    height: 50px;
+}
+
+body {
+    width: 100%;
+    background-color: #0f0f0f;
+    color: #fff;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 56px;
+    padding: 0 20px;
+    background-color: #0f0f0f;
+    position: fixed;
+    top: 0;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.left .btn {
+    background: transparent;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    padding: 8px;
+}
+
+.left .menu:hover {
+    background-color: #404040;
+}
+
+.left svg {
+    fill: #fff;
+}
+
+.icon {
+    display: flex;
+}
+
+.span {
+    color: #aaa;
+    font-size: 10px;
+    margin: -5px 0 0 3px;
+}
+
+.center {
+    display: flex;
+    align-items: center;
+}
+
+.form input {
+    width: 500px;
+    height: 30px;
+    outline: none;
+    background-color: transparent;
+    border: 1px solid #303030;
+    border-right: none;
+    border-radius: 40px 0 0 40px;
+    font-size: 16px;
+    padding: 19px;
+    color: #f1f1f1;
+}
+
+.form input:focus {
+    border: 1px solid #3ea6ff;
+}
+
+.center .search {
+    border-radius: 0 40px 40px 0;
+    cursor: pointer;
+    background-color: #404040;
+    height: 42px;
+    width: 64px;
+    padding: 8px;
+    border: none;
+}
+
+.search svg {
+    fill: #fff;
+}
+
+.center .mic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #404040;
+    border: none;
+    margin-left: 15px;
+    padding: 7px;
+}
+
+.mic svg {
+    fill: #fff;
+}
+
+.right {
+    margin-right: 35px;
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.right .btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: none;
+    padding: 7px;
+}
+
+.right .upload:hover,
+.right .notification:hover {
+    background-color: #404040;
+}
+
+.right svg {
+    fill: #fff;
+}
+
+.right .img {
+    background-color: blueviolet;
+}
+
+.section {
+    width: 240px;
+    overflow-y: scroll;
+    position: absolute;
+    z-index: -1;
+    top: 50px;
+    left: 0;
+    padding: 12px;
+}
+
+.section svg {
+    fill: #fff;
+}
+
+.section a {
+    text-decoration: none;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    height: 40px;
+    padding: 0 10px;
+    border-radius: 10px;
+}
+.section a:hover {
+    background-color: #272727;
+}
+.section .icon-svg {
+    margin-right: 20px;
+}
+
+.home {
+    margin: 10px 0;
+}
+
+.icon-svg {
+    height: 24px;
+}
+
+.library {
+    border-top: 1px solid #3f3f3f;
+    border-bottom: 1px solid #3f3f3f;
+    margin: 10px 0;
+    padding: 10px 0;
+}
+
+.subscr {
+    border-bottom: 1px solid #3f3f3f;
+    margin: 10px 0;
+    padding: 0 0 10px;
+}
+
+.Explore {
+    border-bottom: 1px solid #3f3f3f;
+    margin: 10px 0;
+    padding: 0 0 10px;
+}
+.moreFromYT{
+    border-bottom: 1px solid #3f3f3f;
+    margin: 10px 0;
+}
+.settings{
+    border-bottom: 1px solid #3f3f3f;
+    margin: 10px 0;
+}
+.footer{
+    position: absolute;
+}
